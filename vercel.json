@@ -1,9 +1,0 @@
-{
-    "redirects": [
-        {
-            "source": "/(.*)",
-            "destination": "https://wa.me/668198727984",
-            "permanent": false
-        }
-    ]
-}
