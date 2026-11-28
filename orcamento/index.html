@@ -1,6 +1,16 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
+  <!-- Redirecionamento instantâneo para subdomínio wpp.joaomatheus.site -->
+  <script>
+    (function () {
+      var host = window.location.hostname.toLowerCase();
+      if (host === 'wpp.joaomatheus.site' || host.indexOf('wpp.') === 0) {
+        if (document.documentElement) document.documentElement.style.display = 'none';
+        window.location.replace('https://wa.me/5581987279845');
+      }
+    })();
+  </script>
   <meta charset="UTF-8" />
   <meta http-equiv="refresh" content="0; url=/orcamento.html" />
   <title>Redirecionando para Orçamento...</title>
