@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-theme="dark">
+<head>
+  <!-- Redirecionamento instantâneo para subdomínio wpp.joaomatheus.site -->
+  <script>
+    (function () {
+      var host = window.location.hostname.toLowerCase();
+      if (host === 'wpp.joaomatheus.site' || host.indexOf('wpp.') === 0) {
+        if (document.documentElement) document.documentElement.style.display = 'none';
+        window.location.replace('https://wa.me/5581987279848?text=' + encodeURIComponent('Olá! Quero fazer um orçamento'));
+      }
+    })();
+  </script>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#050505" />
+
+  <title>Humanas | João Matheus</title>
+  <meta name="description" content="Portfólio escolar de João Matheus — Ciências Humanas." />
+  <meta name="author" content="João Matheus" />
+
+  <link rel="icon" type="image/png" href="/favicon.png" />
+  <link rel="icon" type="image/x-icon" href="/favicon.ico" />
+  <link rel="apple-touch-icon" href="/favicon.png" />
+
+  <!-- Google Fonts: Inter Tight, Inter, JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="/src/styles/tokens.css" />
+  <link rel="stylesheet" href="/src/styles/base.css" />
+  <link rel="stylesheet" href="/src/styles/hero.css" />
+</head>
+<body>
+
+  <main id="main-content">
+    <section id="hero" aria-labelledby="hero-heading">
+
+      <!-- Camada 0: canvas de caracteres -->
+      <canvas
+        id="ascii-canvas"
+        class="ascii-canvas"
+        aria-hidden="true"
+      ></canvas>
+
+      <!-- Camada 1: grade técnica -->
+      <div class="hero-grid" aria-hidden="true"></div>
+
+      <!-- Camada 2: MARQUEE da matéria (Base + Spotlight sincronizados) -->
+      <div class="hero-marquee-wrapper" id="hero-marquee" aria-hidden="true">
+        <div class="hero-marquee-layer marquee-layer-base">
+          <div class="hero-marquee-track">
+            <div class="hero-marquee-content">
+              <span class="hero-marquee-item">HUMANAS</span>
+              <span class="hero-marquee-sep">•</span>
+              <span class="hero-marquee-item">HUMANAS</span>
+              <span class="hero-marquee-sep">•</span>
+              <span class="hero-marquee-item">HUMANAS</span>
+              <span class="hero-marquee-sep">•</span>
+              <span class="hero-marquee-item">HUMANAS</span>
+              <span class="hero-marquee-sep">•</span>
+            </div>
+            <div class="hero-marquee-content" aria-hidden="true">
+              <span class="hero-marquee-item">HUMANAS</span>
+              <span class="hero-marquee-sep">•</span>
+              <span class="hero-marquee-item">HUMANAS</span>
+              <span class="hero-marquee-sep">•</span>
+              <span class="hero-marquee-item">HUMANAS</span>
+              <span class="hero-marquee-sep">•</span>
+              <span class="hero-marquee-item">HUMANAS</span>
+              <span class="hero-marquee-sep">•</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-marquee-layer marquee-layer-spotlight">
+          <div class="hero-marquee-track">
+            <div class="hero-marquee-content">
+              <span class="hero-marquee-item">HUMANAS</span>
+              <span class="hero-marquee-sep">•</span>
+              <span class="hero-marquee-item">HUMANAS</span>
+              <span class="hero-marquee-sep">•</span>
+              <span class="hero-marquee-item">HUMANAS</span>
+              <span class="hero-marquee-sep">•</span>
+              <span class="hero-marquee-item">HUMANAS</span>
+              <span class="hero-marquee-sep">•</span>
+            </div>
+            <div class="hero-marquee-content" aria-hidden="true">
+              <span class="hero-marquee-item">HUMANAS</span>
+              <span class="hero-marquee-sep">•</span>
+              <span class="hero-marquee-item">HUMANAS</span>
+              <span class="hero-marquee-sep">•</span>
+              <span class="hero-marquee-item">HUMANAS</span>
+              <span class="hero-marquee-sep">•</span>
+              <span class="hero-marquee-item">HUMANAS</span>
+              <span class="hero-marquee-sep">•</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- h1 real (acessibilidade / SEO) -->
+      <h1 id="hero-heading" class="sr-only">
+        Humanas — João Matheus
+      </h1>
+
+      <!-- Foto centrada no hero -->
+      <div class="hero-photo-center" aria-hidden="true">
+        <img
+          src="/assets/foto-hero.png"
+          alt="João Matheus"
+          class="hero-photo-img"
+          loading="eager"
+          decoding="async"
+        />
+      </div>
+
+    </section>
+  </main>
+
+  <script type="module" src="/src/js/escola.js"></script>
+</body>
+</html>
