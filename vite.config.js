@@ -10,6 +10,8 @@ export default defineConfig({
         main: 'index.html',
         orcamento: 'orcamento.html',
         orcamentoDir: 'orcamento/index.html',
+        escola: 'escola.html',
+        escolaDir: 'escola/index.html',
       },
     },
   },
