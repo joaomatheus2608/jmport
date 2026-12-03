@@ -1,0 +1,164 @@
+/* ==========================================================
+   MATÉRIA – Seção de Atividades do Portfólio Escolar
+   Estética monocromática, editorial e responsiva,
+   alinhada ao design system do portfólio principal.
+   ========================================================== */
+
+.materia-section {
+  position: relative;
+  width: 100%;
+  background-color: var(--bg);
+  border-top: 1px solid var(--gray-800);
+  padding: clamp(64px, 10vh, 110px) 0 clamp(72px, 12vh, 120px) 0;
+}
+
+.materia-container {
+  width: 100%;
+  max-width: 1360px;
+  margin: 0 auto;
+  padding: 0 clamp(20px, 4.5vw, 64px);
+}
+
+.materia-header {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-bottom: clamp(36px, 6vh, 60px);
+}
+
+.materia-kicker {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--gray-400);
+}
+
+.materia-title {
+  font-family: 'Inter Tight', 'Inter', system-ui, sans-serif;
+  font-weight: 800;
+  font-size: clamp(2rem, 4.5vw, 3.6rem);
+  line-height: 1.02;
+  letter-spacing: -0.04em;
+  color: var(--white);
+}
+
+.materia-subtitle {
+  font-family: 'Inter', system-ui, sans-serif;
+  font-size: clamp(0.95rem, 1.2vw, 1.1rem);
+  line-height: 1.6;
+  color: var(--gray-300);
+  max-width: 58ch;
+}
+
+/* ── Grid de Atividades ── */
+.materia-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(20px, 2.5vw, 32px);
+}
+
+.materia-card {
+  display: flex;
+  flex-direction: column;
+  background-color: #0b0b0b;
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 18px;
+  overflow: hidden;
+  transition:
+    transform 0.35s cubic-bezier(0.16, 1, 0.3, 1),
+    border-color 0.35s cubic-bezier(0.16, 1, 0.3, 1),
+    box-shadow 0.35s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .materia-card:hover {
+    transform: translateY(-4px);
+    border-color: rgba(255, 255, 255, 0.32);
+    box-shadow: 0 20px 45px rgba(0, 0, 0, 0.75);
+  }
+
+  .materia-card:hover .materia-card-img {
+    transform: scale(1.04);
+  }
+}
+
+.materia-card--wide {
+  grid-column: span 2;
+  display: grid;
+  grid-template-columns: 1.15fr 1fr;
+}
+
+.materia-card-media {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  overflow: hidden;
+  background-color: #080808;
+}
+
+.materia-card--wide .materia-card-media {
+  aspect-ratio: auto;
+  min-height: 320px;
+  height: 100%;
+}
+
+.materia-card-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  display: block;
+  transition: transform 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.materia-card-body {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 12px;
+  padding: clamp(22px, 3vw, 34px);
+}
+
+.materia-card-tag {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 11px;
+  font-weight: 500;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--gray-400);
+}
+
+.materia-card-title {
+  font-family: 'Inter Tight', 'Inter', system-ui, sans-serif;
+  font-weight: 700;
+  font-size: clamp(1.25rem, 1.8vw, 1.65rem);
+  line-height: 1.15;
+  letter-spacing: -0.025em;
+  color: var(--white);
+}
+
+.materia-card-desc {
+  font-family: 'Inter', system-ui, sans-serif;
+  font-size: 0.95rem;
+  line-height: 1.65;
+  color: var(--gray-300);
+}
+
+/* ── Responsividade ── */
+@media (max-width: 860px) {
+  .materia-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .materia-card--wide {
+    grid-column: span 1;
+    grid-template-columns: 1fr;
+  }
+
+  .materia-card--wide .materia-card-media {
+    aspect-ratio: 4 / 3;
+    min-height: auto;
+  }
+}
